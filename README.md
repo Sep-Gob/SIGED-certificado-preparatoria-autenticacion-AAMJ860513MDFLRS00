@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AAMJ860513MDFLRS00
+AAMJ860513MDFLRS00
